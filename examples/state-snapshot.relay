@@ -1,0 +1,9 @@
+RELAY 1 example-state 2026-11-29T16:00:00Z @ops
+AGENT ops "Ops agent" coordinator
+AGENT owner "Store owner" owner
+CAP @ops deploy limit="Production deploys need owner approval"
+SNAP counts listed=203545 live=87 pending=44
+DEC d-pricing at=2026-11-29T09:11:00Z by=@owner "National packs price by record count on the ladder" why="Flat pricing mispriced the largest packs" src=doc:pricing-sheet-2026-11-28
+CLAIM c-listed "Catalog holds 203,545 listings" v=203545 conf=0.95 ev=@counts bind=@counts.listed
+ITEM i-recheck "Recheck the requirements chart against the live site" owner=@ops status=open stop="Chart rerun live and every gap named"
+END records=7

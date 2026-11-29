@@ -1,0 +1,1313 @@
+{
+  "summary": {
+    "numbers_recall_full": 0.161,
+    "numbers_recall_headline": 0.4549,
+    "names_recall_full": 0.0047,
+    "names_recall_headline": 0.0385,
+    "symbols_recall_full": 0.0,
+    "symbols_recall_headline": 0.0,
+    "dates_recall": 0.5789,
+    "conditions_recall": 0.8115,
+    "token_ratio_overall": 0.0555,
+    "tokens_original_total": 61709,
+    "tokens_relay_total": 3427,
+    "corruptions": {
+      "alter-bound-number": {
+        "applicable": 8,
+        "caught": 8,
+        "designed": true
+      },
+      "alter-unbound-number": {
+        "applicable": 8,
+        "caught": 0,
+        "designed": false
+      },
+      "drop-stop-condition": {
+        "applicable": 8,
+        "caught": 8,
+        "designed": true
+      },
+      "drop-evidence": {
+        "applicable": 8,
+        "caught": 8,
+        "designed": true
+      },
+      "repoint-evidence": {
+        "applicable": 8,
+        "caught": 8,
+        "designed": true
+      },
+      "swap-owner-undeclared": {
+        "applicable": 8,
+        "caught": 8,
+        "designed": true
+      },
+      "swap-owner-declared": {
+        "applicable": 8,
+        "caught": 0,
+        "designed": false
+      },
+      "drop-record": {
+        "applicable": 8,
+        "caught": 8,
+        "designed": true
+      },
+      "conf-overflow": {
+        "applicable": 8,
+        "caught": 8,
+        "designed": true
+      },
+      "duplicate-id": {
+        "applicable": 8,
+        "caught": 8,
+        "designed": true
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "id": "allocation",
+      "kind": "ledger: program allocation and scope rule state",
+      "numbers_full": {
+        "kept": 18,
+        "of": 241,
+        "recall": 0.0747
+      },
+      "numbers_headline": {
+        "kept": 17,
+        "of": 40,
+        "recall": 0.425
+      },
+      "names_full": {
+        "kept": 0,
+        "of": 27,
+        "recall": 0.0
+      },
+      "names_headline": {
+        "kept": 0,
+        "of": 0,
+        "recall": 1.0
+      },
+      "symbols_full": {
+        "kept": 0,
+        "of": 5,
+        "recall": 0.0
+      },
+      "symbols_headline": {
+        "kept": 0,
+        "of": 0,
+        "recall": 1.0
+      },
+      "dates": {
+        "kept": 2,
+        "of": 7,
+        "recall": 0.2857
+      },
+      "conditions": {
+        "kept": 200,
+        "of": 205,
+        "total_condition_lines": 244,
+        "recall": 0.9756
+      },
+      "precision_numbers": 0.9,
+      "relay_only_numbers": [
+        "0.95",
+        "0.97"
+      ],
+      "tokens_original": 27202,
+      "tokens_relay": 509,
+      "token_ratio": 0.0187,
+      "corruptions": {
+        "alter-bound-number": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_BIND_MISMATCH",
+          "expected_code_seen": true,
+          "codes": [
+            "E_BIND_MISMATCH"
+          ]
+        },
+        "alter-unbound-number": {
+          "applicable": true,
+          "designed_to_catch": false,
+          "caught": false,
+          "expected_code": null,
+          "expected_code_seen": null,
+          "codes": []
+        },
+        "drop-stop-condition": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_SYNTAX",
+          "expected_code_seen": true,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "drop-evidence": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_SYNTAX",
+          "expected_code_seen": true,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "repoint-evidence": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_UNRESOLVED_REF",
+          "expected_code_seen": true,
+          "codes": [
+            "E_UNRESOLVED_REF"
+          ]
+        },
+        "swap-owner-undeclared": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_UNDEF_AGENT",
+          "expected_code_seen": true,
+          "codes": [
+            "E_UNDEF_AGENT"
+          ]
+        },
+        "swap-owner-declared": {
+          "applicable": true,
+          "designed_to_catch": false,
+          "caught": false,
+          "expected_code": null,
+          "expected_code_seen": null,
+          "codes": []
+        },
+        "drop-record": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_COUNT_MISMATCH",
+          "expected_code_seen": true,
+          "codes": [
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "conf-overflow": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_BAD_CONF",
+          "expected_code_seen": false,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "duplicate-id": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_DUP_ID",
+          "expected_code_seen": true,
+          "codes": [
+            "E_DUP_ID",
+            "E_COUNT_MISMATCH"
+          ]
+        }
+      }
+    },
+    {
+      "id": "shelf-campaign",
+      "kind": "ledger: whole directory scan campaign",
+      "numbers_full": {
+        "kept": 23,
+        "of": 219,
+        "recall": 0.105
+      },
+      "numbers_headline": {
+        "kept": 21,
+        "of": 54,
+        "recall": 0.3889
+      },
+      "names_full": {
+        "kept": 0,
+        "of": 4,
+        "recall": 0.0
+      },
+      "names_headline": {
+        "kept": 0,
+        "of": 0,
+        "recall": 1.0
+      },
+      "symbols_full": {
+        "kept": 0,
+        "of": 0,
+        "recall": 1.0
+      },
+      "symbols_headline": {
+        "kept": 0,
+        "of": 0,
+        "recall": 1.0
+      },
+      "dates": {
+        "kept": 1,
+        "of": 1,
+        "recall": 1.0
+      },
+      "conditions": {
+        "kept": 1,
+        "of": 4,
+        "total_condition_lines": 27,
+        "recall": 0.25
+      },
+      "precision_numbers": 0.92,
+      "relay_only_numbers": [
+        "0.9",
+        "0.95"
+      ],
+      "tokens_original": 7556,
+      "tokens_relay": 492,
+      "token_ratio": 0.0651,
+      "corruptions": {
+        "alter-bound-number": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_BIND_MISMATCH",
+          "expected_code_seen": true,
+          "codes": [
+            "E_BIND_MISMATCH"
+          ]
+        },
+        "alter-unbound-number": {
+          "applicable": true,
+          "designed_to_catch": false,
+          "caught": false,
+          "expected_code": null,
+          "expected_code_seen": null,
+          "codes": []
+        },
+        "drop-stop-condition": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_SYNTAX",
+          "expected_code_seen": true,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "drop-evidence": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_SYNTAX",
+          "expected_code_seen": true,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "repoint-evidence": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_UNRESOLVED_REF",
+          "expected_code_seen": true,
+          "codes": [
+            "E_UNRESOLVED_REF"
+          ]
+        },
+        "swap-owner-undeclared": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_UNDEF_AGENT",
+          "expected_code_seen": true,
+          "codes": [
+            "E_UNDEF_AGENT"
+          ]
+        },
+        "swap-owner-declared": {
+          "applicable": true,
+          "designed_to_catch": false,
+          "caught": false,
+          "expected_code": null,
+          "expected_code_seen": null,
+          "codes": []
+        },
+        "drop-record": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_COUNT_MISMATCH",
+          "expected_code_seen": true,
+          "codes": [
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "conf-overflow": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_BAD_CONF",
+          "expected_code_seen": false,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "duplicate-id": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_DUP_ID",
+          "expected_code_seen": true,
+          "codes": [
+            "E_DUP_ID",
+            "E_COUNT_MISMATCH"
+          ]
+        }
+      }
+    },
+    {
+      "id": "routing",
+      "kind": "plan: Wordfence vs Patchstack routing",
+      "numbers_full": {
+        "kept": 21,
+        "of": 98,
+        "recall": 0.2143
+      },
+      "numbers_headline": {
+        "kept": 21,
+        "of": 37,
+        "recall": 0.5676
+      },
+      "names_full": {
+        "kept": 0,
+        "of": 0,
+        "recall": 1.0
+      },
+      "names_headline": {
+        "kept": 0,
+        "of": 0,
+        "recall": 1.0
+      },
+      "symbols_full": {
+        "kept": 0,
+        "of": 0,
+        "recall": 1.0
+      },
+      "symbols_headline": {
+        "kept": 0,
+        "of": 0,
+        "recall": 1.0
+      },
+      "dates": {
+        "kept": 1,
+        "of": 2,
+        "recall": 0.5
+      },
+      "conditions": {
+        "kept": 7,
+        "of": 17,
+        "total_condition_lines": 22,
+        "recall": 0.4118
+      },
+      "precision_numbers": 0.913,
+      "relay_only_numbers": [
+        "0.8",
+        "0.85"
+      ],
+      "tokens_original": 6059,
+      "tokens_relay": 448,
+      "token_ratio": 0.0739,
+      "corruptions": {
+        "alter-bound-number": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_BIND_MISMATCH",
+          "expected_code_seen": true,
+          "codes": [
+            "E_BIND_MISMATCH"
+          ]
+        },
+        "alter-unbound-number": {
+          "applicable": true,
+          "designed_to_catch": false,
+          "caught": false,
+          "expected_code": null,
+          "expected_code_seen": null,
+          "codes": []
+        },
+        "drop-stop-condition": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_SYNTAX",
+          "expected_code_seen": true,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "drop-evidence": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_SYNTAX",
+          "expected_code_seen": true,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "repoint-evidence": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_UNRESOLVED_REF",
+          "expected_code_seen": true,
+          "codes": [
+            "E_UNRESOLVED_REF"
+          ]
+        },
+        "swap-owner-undeclared": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_UNDEF_AGENT",
+          "expected_code_seen": true,
+          "codes": [
+            "E_UNDEF_AGENT"
+          ]
+        },
+        "swap-owner-declared": {
+          "applicable": true,
+          "designed_to_catch": false,
+          "caught": false,
+          "expected_code": null,
+          "expected_code_seen": null,
+          "codes": []
+        },
+        "drop-record": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_COUNT_MISMATCH",
+          "expected_code_seen": true,
+          "codes": [
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "conf-overflow": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_BAD_CONF",
+          "expected_code_seen": false,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "duplicate-id": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_DUP_ID",
+          "expected_code_seen": true,
+          "codes": [
+            "E_DUP_ID",
+            "E_COUNT_MISMATCH"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wave3",
+      "kind": "handoff report: scan wave completion",
+      "numbers_full": {
+        "kept": 35,
+        "of": 54,
+        "recall": 0.6481
+      },
+      "numbers_headline": {
+        "kept": 18,
+        "of": 22,
+        "recall": 0.8182
+      },
+      "names_full": {
+        "kept": 0,
+        "of": 4,
+        "recall": 0.0
+      },
+      "names_headline": {
+        "kept": 0,
+        "of": 2,
+        "recall": 0.0
+      },
+      "symbols_full": {
+        "kept": 0,
+        "of": 15,
+        "recall": 0.0
+      },
+      "symbols_headline": {
+        "kept": 0,
+        "of": 6,
+        "recall": 0.0
+      },
+      "dates": {
+        "kept": 1,
+        "of": 1,
+        "recall": 1.0
+      },
+      "conditions": {
+        "kept": 2,
+        "of": 4,
+        "total_condition_lines": 8,
+        "recall": 0.5
+      },
+      "precision_numbers": 0.9459,
+      "relay_only_numbers": [
+        "0.9",
+        "0.95"
+      ],
+      "tokens_original": 1607,
+      "tokens_relay": 563,
+      "token_ratio": 0.3503,
+      "corruptions": {
+        "alter-bound-number": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_BIND_MISMATCH",
+          "expected_code_seen": true,
+          "codes": [
+            "E_BIND_MISMATCH"
+          ]
+        },
+        "alter-unbound-number": {
+          "applicable": true,
+          "designed_to_catch": false,
+          "caught": false,
+          "expected_code": null,
+          "expected_code_seen": null,
+          "codes": []
+        },
+        "drop-stop-condition": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_SYNTAX",
+          "expected_code_seen": true,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "drop-evidence": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_SYNTAX",
+          "expected_code_seen": true,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "repoint-evidence": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_UNRESOLVED_REF",
+          "expected_code_seen": true,
+          "codes": [
+            "E_UNRESOLVED_REF"
+          ]
+        },
+        "swap-owner-undeclared": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_UNDEF_AGENT",
+          "expected_code_seen": true,
+          "codes": [
+            "E_UNDEF_AGENT"
+          ]
+        },
+        "swap-owner-declared": {
+          "applicable": true,
+          "designed_to_catch": false,
+          "caught": false,
+          "expected_code": null,
+          "expected_code_seen": null,
+          "codes": []
+        },
+        "drop-record": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_COUNT_MISMATCH",
+          "expected_code_seen": true,
+          "codes": [
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "conf-overflow": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_BAD_CONF",
+          "expected_code_seen": false,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "duplicate-id": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_DUP_ID",
+          "expected_code_seen": true,
+          "codes": [
+            "E_DUP_ID",
+            "E_COUNT_MISMATCH"
+          ]
+        }
+      }
+    },
+    {
+      "id": "known-checks",
+      "kind": "ledger: disclosure and duplicate checks",
+      "numbers_full": {
+        "kept": 6,
+        "of": 177,
+        "recall": 0.0339
+      },
+      "numbers_headline": {
+        "kept": 6,
+        "of": 34,
+        "recall": 0.1765
+      },
+      "names_full": {
+        "kept": 1,
+        "of": 177,
+        "recall": 0.0056
+      },
+      "names_headline": {
+        "kept": 1,
+        "of": 22,
+        "recall": 0.0455
+      },
+      "symbols_full": {
+        "kept": 0,
+        "of": 125,
+        "recall": 0.0
+      },
+      "symbols_headline": {
+        "kept": 0,
+        "of": 18,
+        "recall": 0.0
+      },
+      "dates": {
+        "kept": 2,
+        "of": 4,
+        "recall": 0.5
+      },
+      "conditions": {
+        "kept": 0,
+        "of": 26,
+        "total_condition_lines": 75,
+        "recall": 0.0
+      },
+      "precision_numbers": 0.75,
+      "relay_only_numbers": [
+        "0.9",
+        "0.95"
+      ],
+      "tokens_original": 14401,
+      "tokens_relay": 321,
+      "token_ratio": 0.0223,
+      "corruptions": {
+        "alter-bound-number": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_BIND_MISMATCH",
+          "expected_code_seen": true,
+          "codes": [
+            "E_BIND_MISMATCH"
+          ]
+        },
+        "alter-unbound-number": {
+          "applicable": true,
+          "designed_to_catch": false,
+          "caught": false,
+          "expected_code": null,
+          "expected_code_seen": null,
+          "codes": []
+        },
+        "drop-stop-condition": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_SYNTAX",
+          "expected_code_seen": true,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "drop-evidence": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_SYNTAX",
+          "expected_code_seen": true,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "repoint-evidence": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_UNRESOLVED_REF",
+          "expected_code_seen": true,
+          "codes": [
+            "E_UNRESOLVED_REF"
+          ]
+        },
+        "swap-owner-undeclared": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_UNDEF_AGENT",
+          "expected_code_seen": true,
+          "codes": [
+            "E_UNDEF_AGENT"
+          ]
+        },
+        "swap-owner-declared": {
+          "applicable": true,
+          "designed_to_catch": false,
+          "caught": false,
+          "expected_code": null,
+          "expected_code_seen": null,
+          "codes": []
+        },
+        "drop-record": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_COUNT_MISMATCH",
+          "expected_code_seen": true,
+          "codes": [
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "conf-overflow": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_BAD_CONF",
+          "expected_code_seen": false,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "duplicate-id": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_DUP_ID",
+          "expected_code_seen": true,
+          "codes": [
+            "E_DUP_ID",
+            "E_COUNT_MISMATCH"
+          ]
+        }
+      }
+    },
+    {
+      "id": "submission-13",
+      "kind": "filing record: one vulnerability submission",
+      "numbers_full": {
+        "kept": 9,
+        "of": 23,
+        "recall": 0.3913
+      },
+      "numbers_headline": {
+        "kept": 8,
+        "of": 15,
+        "recall": 0.5333
+      },
+      "names_full": {
+        "kept": 0,
+        "of": 0,
+        "recall": 1.0
+      },
+      "names_headline": {
+        "kept": 0,
+        "of": 0,
+        "recall": 1.0
+      },
+      "symbols_full": {
+        "kept": 0,
+        "of": 0,
+        "recall": 1.0
+      },
+      "symbols_headline": {
+        "kept": 0,
+        "of": 0,
+        "recall": 1.0
+      },
+      "dates": {
+        "kept": 2,
+        "of": 2,
+        "recall": 1.0
+      },
+      "conditions": {
+        "kept": 1,
+        "of": 1,
+        "total_condition_lines": 10,
+        "recall": 1.0
+      },
+      "precision_numbers": 0.6923,
+      "relay_only_numbers": [
+        "0.9",
+        "0.95",
+        "4.7",
+        "862"
+      ],
+      "tokens_original": 1481,
+      "tokens_relay": 303,
+      "token_ratio": 0.2046,
+      "corruptions": {
+        "alter-bound-number": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_BIND_MISMATCH",
+          "expected_code_seen": true,
+          "codes": [
+            "E_BIND_MISMATCH"
+          ]
+        },
+        "alter-unbound-number": {
+          "applicable": true,
+          "designed_to_catch": false,
+          "caught": false,
+          "expected_code": null,
+          "expected_code_seen": null,
+          "codes": []
+        },
+        "drop-stop-condition": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_SYNTAX",
+          "expected_code_seen": true,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "drop-evidence": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_SYNTAX",
+          "expected_code_seen": true,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "repoint-evidence": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_UNRESOLVED_REF",
+          "expected_code_seen": true,
+          "codes": [
+            "E_UNRESOLVED_REF"
+          ]
+        },
+        "swap-owner-undeclared": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_UNDEF_AGENT",
+          "expected_code_seen": true,
+          "codes": [
+            "E_UNDEF_AGENT"
+          ]
+        },
+        "swap-owner-declared": {
+          "applicable": true,
+          "designed_to_catch": false,
+          "caught": false,
+          "expected_code": null,
+          "expected_code_seen": null,
+          "codes": []
+        },
+        "drop-record": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_COUNT_MISMATCH",
+          "expected_code_seen": true,
+          "codes": [
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "conf-overflow": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_BAD_CONF",
+          "expected_code_seen": false,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "duplicate-id": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_DUP_ID",
+          "expected_code_seen": true,
+          "codes": [
+            "E_DUP_ID",
+            "E_COUNT_MISMATCH"
+          ]
+        }
+      }
+    },
+    {
+      "id": "lane153",
+      "kind": "product lane state: built product, tests, gaps, next steps",
+      "numbers_full": {
+        "kept": 15,
+        "of": 29,
+        "recall": 0.5172
+      },
+      "numbers_headline": {
+        "kept": 13,
+        "of": 27,
+        "recall": 0.4815
+      },
+      "names_full": {
+        "kept": 0,
+        "of": 1,
+        "recall": 0.0
+      },
+      "names_headline": {
+        "kept": 0,
+        "of": 1,
+        "recall": 0.0
+      },
+      "symbols_full": {
+        "kept": 0,
+        "of": 8,
+        "recall": 0.0
+      },
+      "symbols_headline": {
+        "kept": 0,
+        "of": 5,
+        "recall": 0.0
+      },
+      "dates": {
+        "kept": 1,
+        "of": 1,
+        "recall": 1.0
+      },
+      "conditions": {
+        "kept": 0,
+        "of": 2,
+        "total_condition_lines": 4,
+        "recall": 0.0
+      },
+      "precision_numbers": 0.8333,
+      "relay_only_numbers": [
+        "0.9",
+        "0.97",
+        "11"
+      ],
+      "tokens_original": 1163,
+      "tokens_relay": 344,
+      "token_ratio": 0.2958,
+      "corruptions": {
+        "alter-bound-number": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_BIND_MISMATCH",
+          "expected_code_seen": true,
+          "codes": [
+            "E_BIND_MISMATCH"
+          ]
+        },
+        "alter-unbound-number": {
+          "applicable": true,
+          "designed_to_catch": false,
+          "caught": false,
+          "expected_code": null,
+          "expected_code_seen": null,
+          "codes": []
+        },
+        "drop-stop-condition": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_SYNTAX",
+          "expected_code_seen": true,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "drop-evidence": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_SYNTAX",
+          "expected_code_seen": true,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "repoint-evidence": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_UNRESOLVED_REF",
+          "expected_code_seen": true,
+          "codes": [
+            "E_UNRESOLVED_REF"
+          ]
+        },
+        "swap-owner-undeclared": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_UNDEF_AGENT",
+          "expected_code_seen": true,
+          "codes": [
+            "E_UNDEF_AGENT"
+          ]
+        },
+        "swap-owner-declared": {
+          "applicable": true,
+          "designed_to_catch": false,
+          "caught": false,
+          "expected_code": null,
+          "expected_code_seen": null,
+          "codes": []
+        },
+        "drop-record": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_COUNT_MISMATCH",
+          "expected_code_seen": true,
+          "codes": [
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "conf-overflow": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_BAD_CONF",
+          "expected_code_seen": false,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "duplicate-id": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_DUP_ID",
+          "expected_code_seen": true,
+          "codes": [
+            "E_DUP_ID",
+            "E_COUNT_MISMATCH"
+          ]
+        }
+      }
+    },
+    {
+      "id": "claims-register",
+      "kind": "claims register: product claims bound to evidence",
+      "numbers_full": {
+        "kept": 15,
+        "of": 41,
+        "recall": 0.3659
+      },
+      "numbers_headline": {
+        "kept": 2,
+        "of": 4,
+        "recall": 0.5
+      },
+      "names_full": {
+        "kept": 0,
+        "of": 1,
+        "recall": 0.0
+      },
+      "names_headline": {
+        "kept": 0,
+        "of": 1,
+        "recall": 0.0
+      },
+      "symbols_full": {
+        "kept": 0,
+        "of": 3,
+        "recall": 0.0
+      },
+      "symbols_headline": {
+        "kept": 0,
+        "of": 3,
+        "recall": 0.0
+      },
+      "dates": {
+        "kept": 1,
+        "of": 1,
+        "recall": 1.0
+      },
+      "conditions": {
+        "kept": 0,
+        "of": 1,
+        "total_condition_lines": 5,
+        "recall": 0.0
+      },
+      "precision_numbers": 0.8333,
+      "relay_only_numbers": [
+        "0.95",
+        "0.97",
+        "12"
+      ],
+      "tokens_original": 2240,
+      "tokens_relay": 447,
+      "token_ratio": 0.1996,
+      "corruptions": {
+        "alter-bound-number": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_BIND_MISMATCH",
+          "expected_code_seen": true,
+          "codes": [
+            "E_BIND_MISMATCH"
+          ]
+        },
+        "alter-unbound-number": {
+          "applicable": true,
+          "designed_to_catch": false,
+          "caught": false,
+          "expected_code": null,
+          "expected_code_seen": null,
+          "codes": []
+        },
+        "drop-stop-condition": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_SYNTAX",
+          "expected_code_seen": true,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "drop-evidence": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_SYNTAX",
+          "expected_code_seen": true,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "repoint-evidence": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_UNRESOLVED_REF",
+          "expected_code_seen": true,
+          "codes": [
+            "E_UNRESOLVED_REF"
+          ]
+        },
+        "swap-owner-undeclared": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_UNDEF_AGENT",
+          "expected_code_seen": true,
+          "codes": [
+            "E_UNDEF_AGENT"
+          ]
+        },
+        "swap-owner-declared": {
+          "applicable": true,
+          "designed_to_catch": false,
+          "caught": false,
+          "expected_code": null,
+          "expected_code_seen": null,
+          "codes": []
+        },
+        "drop-record": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_COUNT_MISMATCH",
+          "expected_code_seen": true,
+          "codes": [
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "conf-overflow": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_BAD_CONF",
+          "expected_code_seen": false,
+          "codes": [
+            "E_SYNTAX",
+            "E_COUNT_MISMATCH"
+          ]
+        },
+        "duplicate-id": {
+          "applicable": true,
+          "designed_to_catch": true,
+          "caught": true,
+          "expected_code": "E_DUP_ID",
+          "expected_code_seen": true,
+          "codes": [
+            "E_DUP_ID",
+            "E_COUNT_MISMATCH"
+          ]
+        }
+      }
+    }
+  ]
+}
